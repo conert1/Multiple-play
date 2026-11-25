@@ -276,25 +276,3 @@ function celebrate() {
 
 // module.exports = { Game };
 export {Game}
-/*
-
-1️⃣ Resize the Image (change pixel dimensions)
-
-If you want your image to be exactly 1920×1080 px:
-
-Open your image in GIMP.
-
-Go to Image → Scale Image…
-
-In the dialog:
-
-Set Width: 1920
-
-Set Height: 1080
-
-Make sure Interpolation is set to Cubic (good quality for scaling).
-
-Click Scale.
-
-✅ This changes the pixel dimensions, but it may stretch the image if the original aspect ratio isn’t 16:9.
-*/
